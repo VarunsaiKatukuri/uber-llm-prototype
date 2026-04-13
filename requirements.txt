@@ -1,8 +1,7 @@
 chromadb
-openai
-langchain
-langchain-openai
-python-dotenv
 fastapi
 uvicorn
 pydantic
+python-dotenv
+sentence-transformers
+ollama
